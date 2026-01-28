@@ -82,3 +82,9 @@ Route::middleware('auth')->group(function () {
 });
 
 require __DIR__ . '/auth.php';
+
+//Project General Instructions:
+// Implement the Statement of Account (SOA) generation module by making
+// the Email, View, and Job, use dispatch with a delay of 5 seconds. 
+// Use mailtrap for your email testing.
+
